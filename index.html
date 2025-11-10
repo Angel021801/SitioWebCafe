@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Mundo del Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <span id="toggleMenu" class="menu-icon">☰</span>
+    <h1>El Mundo del Café</h1>
+    <div class="usuario-contenedor">
+      <input type="email" id="correoInput" placeholder="Tu correo">
+      <label for="fotoInput" class="subir-foto">📷</label>
+      <input type="file" id="fotoInput" accept="image/*" hidden>
+      <img id="imagenUsuario" src="" alt="Usuario">
+    </div>
+  </header>
+
+  <!-- SIDEBAR -->
+  <nav id="sidebar" class="sidebar">
+    <ul>
+      <li><button class="menu-btn" data-section="historia">Historia del Café</button></li>
+      <li><button class="menu-btn" data-section="cosecha">Cosecha</button></li>
+      <li><button class="menu-btn" data-section="proceso">Proceso</button></li>
+      <li><button class="menu-btn" data-section="cafeterias">Cafeterías</button></li>
+      <li><button class="menu-btn" data-section="hecho">Hecho en Casa</button></li>
+    </ul>
+  </nav>
+
+  <!-- CONTENIDO -->
+  <main>
+    <!-- HISTORIA DEL CAFÉ -->
+    <section id="historia" class="contenido visible">
+      <h2>Historia del Café</h2>
+      <p>
+        El café es mucho más que una bebida; es un símbolo cultural, un motor económico y una tradición que ha cruzado continentes y generaciones. 
+        Su historia comienza en las montañas de Etiopía, donde, según la leyenda, un joven pastor llamado Kaldi observó cómo sus cabras se llenaban 
+        de energía al consumir unas cerezas rojas brillantes. Intrigado, probó los frutos y descubrió sus efectos estimulantes. 
+      </p>
+      <p>
+        Desde ahí, el café viajó hacia la península arábiga, donde se convirtió en parte esencial de la vida social y espiritual. En Yemen,
+         alrededor del siglo XV, los sufíes utilizaban el café en sus rituales nocturnos de meditación. Posteriormente, la bebida llegó
+          a Turquía, donde nacieron las primeras <i>qahveh khaneh</i> o casas de café, espacios que no solo servían la bebida, sino que 
+          también se convirtieron en centros de debate político, cultural y artístico.
+      </p>
+      <p>
+        En el siglo XVII, el café desembarcó en Europa. Primero fue visto con sospecha, pero pronto conquistó ciudades como Londres, París
+         y Viena, dando origen a las famosas cafeterías europeas. Estos lugares se convirtieron en el epicentro de ideas revolucionarias,
+          discusiones filosóficas y movimientos artísticos. 
+        El café, más que una bebida, se transformó en una excusa para reunir mentes brillantes.
+      </p>
+      <p>
+        Hoy en día, el café es una de las mercancías más comercializadas del mundo, con millones de personas que dependen de su producción, 
+        comercio y consumo. Su historia nos recuerda que, más allá del aroma y el sabor, cada taza de café guarda siglos de tradición, 
+        cultura y transformación social.
+      </p>
+      <div class="decoracion">☕✨</div>
+      <div class="carousel">
+        <img src="la-historia-del-café" alt="Historia 1" class="active">
+        <img src="descarga" alt="Historia 2">
+      </div>
+      <div class="video">
+      
+      </div>
+      <!-- Sección de comentarios -->
+  <div class="comentarios"> "<iframe width="1500" height="700" src="https://www.youtube.com/embed/QTNXeH6f-u8" title="La Historia del Café" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>" 
+              </iframe>
+    <h2>Comentarios</h2>
+
+    <!-- Formulario -->
+    <form id="comentarioForm">
+      <input type="text" id="nombre" placeholder="Tu nombre" required />
+      <textarea id="comentario" placeholder="Escribe tu comentario..." required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+
+    <!-- Lista de comentarios -->
+    <ul id="listaComentarios">
+  <li><strong>Ana:</strong> Me encantó la explicación sobre los orígenes del café, muy interesante. 
+      <button class="like-btn">👍 <span class="like-count">0</span></button></li>
+  <li><strong>Carlos:</strong> El video está muy bien hecho, aprendí cosas nuevas. 
+      <button class="like-btn">👍 <span class="like-count">0</span></button></li>
+  <li><strong>Lucía:</strong> Siempre tomo café, pero no sabía que venía de Etiopía. 
+      <button class="like-btn">👍 <span class="like-count">0</span></button></li>
+  <li><strong>Pedro:</strong> Excelente contenido, espero más secciones así de completas. 
+      <button class="like-btn">👍 <span class="like-count">0</span></button></li>
+  <li><strong>Sofía:</strong> El café es parte de mi vida diaria, gracias por la información. 
+      <button class="like-btn">👍 <span class="like-count">0</span></button></li>
+  <li><strong>Jorge:</strong> Muy buena redacción, fácil de leer y entender. 
+      <button class="like-btn">👍 <span class="like-count">0</span></button></li>
+  <li><strong>Valeria:</strong> Qué lindo saber la historia detrás de algo tan cotidiano. 
+      <button class="like-btn">👍 <span class="like-count">0</span></button></li>
+  <li><strong>Marcos:</strong> Felicidades, este blog se ve muy prometedor. 
+      <button class="like-btn">👍 <span class="like-count">0</span></button></li>
+  <li><strong>Fernanda:</strong> Me motivó a investigar más sobre la cultura del café. 
+      <button class="like-btn">👍 <span class="like-count">0</span></button></li>
+  <li><strong>Hugo:</strong> Perfecto para compartir con amigos amantes del café. 
+      <button class="like-btn">👍 <span class="like-count">0</span></button></li>
+</ul>
+  </div>
+</section>
+    </section>
+
+    <!-- COSECHA -->
+    <section id="cosecha" class="contenido">
+      <h2>Cosecha</h2>
+      <p>
+        La cosecha del café es uno de los momentos más esperados en la vida de los caficultores. Generalmente se realiza una vez al año, aunque en algunos países con climas tropicales puede haber dos temporadas. El proceso es delicado, pues no todas las cerezas maduran al mismo tiempo. 
+        Por eso, en la mayoría de las regiones productoras, la recolección es manual: los trabajadores seleccionan cuidadosamente las cerezas maduras, que son de un rojo intenso, dejando las verdes para recogerlas más adelante.
+      </p>
+      <p>
+        En algunas plantaciones industriales, especialmente en países como Brasil, se utilizan máquinas cosechadoras que sacuden los árboles para recoger las cerezas. Sin embargo, este método es menos preciso y puede afectar la calidad, ya que recolecta frutos verdes o sobremaduros. 
+        En contraste, la cosecha manual asegura una mejor selección, aunque es más costosa y requiere una gran cantidad de mano de obra.
+      </p>
+      <p>
+        El trabajo en los cafetales es arduo: los recolectores suelen empezar desde la madrugada y cargan cestas a la cintura, que van llenando con las cerezas. Cada saco lleno representa horas de esfuerzo físico y dedicación. Una vez recolectadas, las cerezas se llevan al beneficio, donde comienza la siguiente etapa: el procesamiento.
+      </p>
+      <div class="decoracion">🌱</div>
+      <div class="carousel">
+        <img src="img/images.jpg" alt="Cosecha 1" class="active">
+        <img src="img/images1.jpg" alt="Cosecha 2">
+      </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section id="proceso" class="contenido">
+      <h2>Proceso</h2>
+      <p>
+        Después de la cosecha, las cerezas de café inician un recorrido fascinante que definirá su sabor y aroma final. El primer paso es el <b>despulpado</b>, donde se separa la pulpa del grano. Luego, dependiendo del método, los granos pasan por distintos procesos:
+      </p>
+      <p>
+        - <b>Proceso húmedo:</b> Las cerezas se fermentan en agua, permitiendo que los azúcares y mucílagos se desprendan. Este método resalta notas más frutales y brillantes en la taza.<br>
+        - <b>Proceso seco:</b> Las cerezas se extienden al sol y se secan enteras durante semanas. Este proceso resalta sabores más intensos y cuerpo en el café.<br>
+        - <b>Proceso honey:</b> Es un intermedio entre los anteriores; parte del mucílago se mantiene en el grano durante el secado, creando un perfil dulce y complejo.
+      </p>
+      <p>
+        Tras el secado, los granos son trillados, clasificados y tostados. El <b>tostado</b> es una fase clave: un tostado ligero resalta la acidez y los aromas florales, mientras que un tostado oscuro intensifica el cuerpo y las notas de chocolate o caramelo. 
+        Finalmente, los granos se muelen y se preparan en métodos como espresso, prensa francesa, Chemex o moka, cada uno con su propio encanto y carácter.
+      </p>
+      <div class="decoracion">🔥</div>
+      <div class="carousel">
+        <img src="img/proceso1.jpg" alt="Proceso 1" class="active">
+        <img src="img/proceso2.jpg" alt="Proceso 2">
+      </div>
+    </section>
+
+    <!-- CAFETERÍAS -->
+    <section id="cafeterias" class="contenido">
+      <h2>Cafeterías</h2>
+      <p>
+        Las cafeterías no son solo lugares donde se sirve café; son espacios sociales, culturales y hasta artísticos que han acompañado la historia de la humanidad. En Europa del siglo XVIII, las cafete
+        rías eran llamadas “penny universities” en Inglaterra, porque con solo un penique podías entrar, pedir un café y conversar con intelectuales, escritores y comerciantes.
+      </p>
+      <p>
+        En París, los cafés se convirtieron en puntos de encuentro de filósofos como Voltaire, Rousseau y Diderot, quienes discutían 
+        ideas que terminarían influyendo en la Revolución Francesa. En Viena, los cafés se transformaron en refugios para músicos y 
+        artistas como Mozart, Beethoven y Freud.
+      </p>
+      <p>
+        Hoy en día, las cafeterías modernas se dividen en dos mundos: las cadenas internacionales, que estandarizan sabores y 
+        experiencias, y las cafeterías de especialidad, que buscan resaltar la trazabilidad, los métodos artesanales y la relación 
+        directa con los productores. Ambos tipos de cafeterías cumplen un papel: el primero, democratizar el acceso al café; el
+         segundo, educar y sensibilizar al consumidor sobre la riqueza detrás de cada taza.
+      </p>
+      <div class="decoracion">🏠☕</div>
+      <div class="carousel">
+        <img src="img/cafeteria1.jpg" alt="Cafetería 1" class="active">
+        <img src="img/cafeteria2.jpg" alt="Cafetería 2">
+      </div>
+    </section>
+
+    <!-- HECHO EN CASA -->
+    <section id="hecho" class="contenido">
+      <h2>Hecho en Casa</h2>
+      <p>
+        Preparar café en casa es un arte y un ritual. Más allá de la practicidad, hacerlo con nuestras propias manos nos conecta
+         con el origen de los granos y con el momento presente. Hoy en día, existen múltiples métodos para hacerlo en casa,
+          cada uno con características únicas.
+      </p>
+      <p>
+        La <b>cafetera italiana</b> o moka es uno de los clásicos, ideal para quienes disfrutan de un café intenso y con 
+        cuerpo. La <b>prensa francesa</b>, en cambio, ofrece una extracción más completa, resaltando los aceites naturales
+         del café. Para los que buscan precisión y pureza en el sabor, métodos como el <b>V60</b> o la <b>Chemex</b> son
+          ideales, ya que permiten controlar el flujo del agua y la molienda.
+      </p>
+      <p>
+        Preparar café en casa también es una oportunidad de experimentar: variar el tipo de grano, el nivel de tostado,
+         la molienda y la temperatura del agua puede transformar totalmente el perfil de la bebida. Además, permite 
+         personalizar cada taza a nuestro gusto y crear un momento de calma, reflexión y disfrute en medio de la rutina.
+      </p>
+      <div class="decoracion">🏡</div>
+      <div class="carousel">
+        <img src="imagenes/descarga _1" alt="Casa 1" class="active">
+        <img src="img/casa2.jpg" alt="Casa 2">
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Blog del Café - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

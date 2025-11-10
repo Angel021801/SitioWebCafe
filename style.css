@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: arial bold, sans-serif;
+  background: #f7f1e3;
+  color: #3e2723;
+}
+
+/* HEADER */
+header {
+  background: #6f4e37;
+  color: white;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.menu-icon {
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.usuario-contenedor {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#correoInput {
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+.subir-foto {
+  background: #d7ccc8;
+  padding: 5px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#imagenUsuario {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.comentarios {
+  margin-top: 40px;
+  padding: 20px;
+  background: #f4f4f4;
+  border-radius: 10px;
+}
+
+.comentarios h2 {
+  margin-bottom: 15px;
+}
+
+.comentarios form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.comentarios input,
+.comentarios textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.comentarios button {
+  background: #6b4f34;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.comentarios button:hover {
+  background: #543d28;
+}
+
+.comentarios ul {
+  list-style: none;
+  padding: 0;
+}
+
+.comentarios li {
+  margin-bottom: 10px;
+  padding: 10px;
+  background: white;
+  border-radius: 6px;
+}
+/* SIDEBAR */
+.sidebar {
+  position: fixed;
+  left: -250px;
+  top: 0;
+  height: 100%;
+  width: 250px;
+  background: #4e342e;
+  transition: left 0.3s ease;
+  padding-top: 60px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  padding: 15px;
+}
+
+.sidebar ul li button {
+  background: none;
+  border: none;
+  color: rgb(113, 77, 77);
+  font-size: 18px;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+}
+
+.sidebar ul li button:hover {
+  background: #6d4c41;
+}
+
+/* MAIN CONTENT */
+main {
+  margin: 20px;
+}
+
+.contenido {
+  display: none;
+  text-align: center;
+}
+
+.contenido.visible {
+  display: block;
+}
+
+.decoracion {
+  margin: 10px 0;
+  font-size: 18px;
+  color: #a1887f;
+}
+
+/* CAROUSEL */
+.carousel {
+  position: relative;
+  overflow: hidden;
+  max-width: 800px;
+  margin: auto;
+}
+
+.carousel img {
+  width: 100%;
+  display: none;
+}
+
+.carousel img.active {
+  display: block;
+}
+
+.carousel .prev, .carousel .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: rgb(189, 144, 144);
+  padding: 10px;
+  cursor: pointer;
+  border: none;
+}
+
+.carousel .prev {
+  left: 10px;
+}
+
+.carousel .next {
+  right: 10px;
+}
+
+/* FOOTER */
+footer {
+  background: #6f4e37;
+  color: rgb(50, 43, 43);
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
