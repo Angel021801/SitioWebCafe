@@ -7,13 +7,13 @@
 body {
   font-family: arial bold, sans-serif;
   background: #f7f1e3;
-  color: #3e2723;
+  color: #cecece;
 }
 
 /* HEADER */
 header {
   background: #6f4e37;
-  color: white;
+  color: rgb(134, 0, 0);
   padding: 10px;
   display: flex;
   align-items: center;
